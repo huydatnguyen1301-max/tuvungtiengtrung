@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ôn từ vựng tiếng Trung</title>
+<style>
+:root{font:16px system-ui,sans-serif;color:#202b38;background:#f1f5f2;--green:#165b49;--line:#d9e4dd}*{box-sizing:border-box}body{margin:0}header{background:#123c33;color:white;padding:36px max(24px,calc((100vw - 880px)/2));}h1{margin:0;font-size:clamp(28px,5vw,42px);letter-spacing:-.035em}header p{color:#d2e8dc;margin:10px 0 0}main{max-width:928px;margin:auto;padding:24px}button,select,input{font:inherit}button,select{cursor:pointer;border:1px solid var(--line);border-radius:12px;background:white;color:inherit;padding:12px 16px}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #548cfc;outline-offset:2px}button:hover:not(:disabled){border-color:var(--green);background:#eaf6ef}button:disabled{opacity:.72;cursor:default}.toolbar,.modes,.actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.toolbar{justify-content:space-between;margin-bottom:16px}.modes{margin-bottom:16px}.primary,.modes [aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}button.primary:hover:not(:disabled),.modes [aria-pressed=true]:hover{background:#104639}.card{background:white;border:1px solid var(--line);border-radius:22px;padding:clamp(20px,5vw,42px);box-shadow:0 12px 30px #1739290b}.meta{color:#496259;margin:0 0 14px}progress{width:100%;accent-color:var(--green);height:10px}.prompt{font-size:clamp(24px,5vw,46px);margin:12px 0 20px;line-height:1.35;overflow-wrap:anywhere}.options{display:grid;grid-template-columns:1fr 1fr;gap:10px}.options button{text-align:left}.correct{background:#dbf4e4!important;border-color:#328258!important}.incorrect{background:#ffe8e6!important;border-color:#b23e33!important}input{width:min(100%,370px);border:1px solid #80958b;border-radius:12px;padding:12px;margin-right:6px}.feedback{margin:14px 0;line-height:1.6}.feedback:empty{display:none}.actions{margin-top:16px}.hint{color:#496259}.hidden{display:none}@media(max-width:510px){.options{grid-template-columns:1fr}form button{margin-top:8px}}
+</style>
+<header><h1>Ôn từ vựng tiếng Trung</h1><p>Bài 1–10 và 21–27 · <span id="total"></span> mục từ vựng</p></header>
+<main>
+<div class="toolbar"><label>Phạm vi <select id="lesson" aria-label="Phạm vi ôn"></select></label><span id="coverage"></span></div>
+<nav class="modes" aria-label="Chế độ luyện">
+<button data-mode="choice">Trắc nghiệm</button><button data-mode="blank">Điền chỗ trống</button><button data-mode="type">Gõ chữ Hán</button><button data-mode="flash">Flashcard tự chấm</button>
+</nav>
+<section class="card" id="card" aria-labelledby="instruction"></section>
+</main>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</html>
